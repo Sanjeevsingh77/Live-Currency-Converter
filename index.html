@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Currency Converter</h1>
+
+<div class="converter">
+
+<input type="number" id="amount" placeholder="Enter amount">
+
+<div class="currency-select">
+
+<select id="fromCurrency">
+<option value="USD">USD - US Dollar</option>
+<option value="INR">INR - Indian Rupee</option>
+<option value="EUR">EUR - Euro</option>
+<option value="GBP">GBP - British Pound</option>
+<option value="JPY">JPY - Japanese Yen</option>
+</select>
+
+<span>➡</span>
+
+<select id="toCurrency">
+<option value="INR">INR - Indian Rupee</option>
+<option value="USD">USD - US Dollar</option>
+<option value="EUR">EUR - Euro</option>
+<option value="GBP">GBP - British Pound</option>
+<option value="JPY">JPY - Japanese Yen</option>
+</select>
+
+</div>
+
+<button onclick="convertCurrency()">Convert</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
